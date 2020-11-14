@@ -31,3 +31,9 @@ afl-as.h       afl-gcc     afl-showmap            config.h     packages.txt     
 afl-clang      afl-gcc.c   afl-showmap.c          debug.h      qemu_mode            testcases
 afl-clang++    afl-gotcpu  afl-tmin               docs         qemu-system-aarch64  test-instr.c
 ```
+
+Other TriforceAFL based tool:
+```
+jshi19@ub2-uefi-b01:~/wksp_efi/par_excitedbi-excitedbi-2$ sudo ./setupAfl.sh
+jshi19@ub2-uefi-b01:~/wksp_efi/par_excitedbi-excitedbi-2$ ./afl-fuzz -i inputs/ -o outputs -QQ -- ./afl-qemu-system-trace -nographic  -pflash bios.bin -hda fat:myHda -net none -aflFile @@
+```
